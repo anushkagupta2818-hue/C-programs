@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main(){
+    int length=45;
+    int breadth=50;
+    int area=length*breadth;
+    printf("The area of rectangle is %d" , area);
+    return 0;
+}
