@@ -1,0 +1,8 @@
+#include <stdio.h>
+
+int main(){
+    int r=6;
+    int area=(3.14*r*r);
+    printf("The area of circle with radius %d is %d", area);
+    return 0;
+}
