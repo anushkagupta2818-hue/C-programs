@@ -1,0 +1,10 @@
+include <stdio.h>
+
+int main(){
+    float p=34.1;
+    int  r= 8;
+    int t=5;
+    float f=(p*r*t/100);//use float for decimal values or else the answer might come wrong
+    printf("The value of simple interest is %f",f);
+    return 0;
+}
