@@ -1,0 +1,25 @@
+#include <stdio.h>
+int main(){
+    char c;
+    int marks;
+    printf("Enter the marks");
+    scanf("%d",&marks);
+    if(marks<=100 && marks>=90)
+    {
+        printf("A is the grade of the student");
+    }
+        else if(marks<=90 && marks>=80)
+    {
+        printf("B is the grade of the student");
+    }
+    else if(marks<=80 && marks>=70)
+    {
+        printf("C is the grade of the student");
+    }
+    else
+    {
+        printf("D is the grade of the student");
+    }
+    
+    return 0;
+}
