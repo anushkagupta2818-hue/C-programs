@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main()
+{
+    int a=5;
+    int* x=&a; //int* is used to store address
+    printf("%p\n",x); //%p is to print address
+    
+    return 0;
+}
