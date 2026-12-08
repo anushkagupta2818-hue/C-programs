@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+    int fact=1;
+    int n;
+    printf("Enter value of n:");
+    scanf("%d",&n);
+    while(n>0)
+        {
+            fact=fact*n;
+            n--;
+        }
+    printf("The factorial of a number=%d",fact);
+    return 0;
+}
