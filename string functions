@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <string.h>
+int main()
+{
+    char str1[20]="HELLO\n";
+    char str2[20]="EVERYONE";
+    char str3[20]="ANUSHKA";
+    strcpy(str2,str1);
+    strcat(str3,str1);
+    printf("First string:");
+    puts(str1);
+    printf("Second string:");
+    puts(str2);
+    printf("Combined string:");
+    puts(str3);
+    return 0;
+}
